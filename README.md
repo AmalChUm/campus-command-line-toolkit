@@ -12,7 +12,8 @@ campus-command-line-toolkit/
 ├── requirements.txt
 ├── tools/
 │   ├── __init__.py
-│   └── example_tool.py
+│   ├── example_tool.py
+│   └── note_formatter.py
 ├── tests/
 │   └── test_smoke.py
 └── docs/
@@ -46,5 +47,6 @@ Use a feature branch, make a focused change, test it, and open a pull request. R
 ## Current tools
 
 - Example Tool — starter example showing the required contract.
+- Note Formatter - user enter a title hits enter and then lines and it will format into bullet points.
 
 New tools should add one row to this section and explain how the tool was tested.
